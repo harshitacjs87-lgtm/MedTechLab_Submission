@@ -1,0 +1,3 @@
+echo "1. Learn hoe to design and implement backend APIs with Node.js and Express.
+2. Improve my Git and GitHub workflow for real-world projects.
+3. Gain confidence in deploying backend applications to cloud platforms." > learning_goals.txt
